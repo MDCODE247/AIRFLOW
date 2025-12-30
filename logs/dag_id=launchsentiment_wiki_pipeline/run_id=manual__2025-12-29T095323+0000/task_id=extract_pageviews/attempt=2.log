@@ -1,0 +1,10 @@
+{"timestamp":"2025-12-29T09:56:58.758128Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2025-12-29T09:56:58.759537Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/wiki_pageviews_dag.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2025-12-29T09:56:58.822322Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2025-12-29T09:56:58.823371Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2025-12-29T09:56:58.827742Z","level":"info","event":"Current task name:extract_pageviews","logger":"task.stdout"}
+{"timestamp":"2025-12-29T09:56:58.828416Z","level":"info","event":"Dag name:launchsentiment_wiki_pipeline","logger":"task.stdout"}
+{"timestamp":"2025-12-29T09:57:00.611211Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":217}
+{"timestamp":"2025-12-29T09:57:00.734447Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2025-12-29T09:57:00.737810Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2025-12-29T09:57:00.748558Z","level":"info","event":"Task operator:<Task(PythonOperator): extract_pageviews>","logger":"task.stdout"}
